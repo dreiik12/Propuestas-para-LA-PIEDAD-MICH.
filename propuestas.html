@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Propuestas La Piedad - Participación Ciudadana</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>Propuestas para La Piedad</h1>
+            <p>Tu voz cuenta para mejorar nuestra ciudad</p>
+        </div>
+    </header>
+
+    <main class="container">
+        <section id="bienvenida">
+            <h2>¿Cómo quieres mejorar La Piedad?</h2>
+            <p>Desde bacheo hasta proyectos culturales, comparte tu idea con la comunidad.</p>
+        </section>
+
+        <section id="formulario">
+            <div class="card">
+                <h3>Envía tu propuesta</h3>
+                <form id="propuestaForm">
+                    <label for="nombre">Nombre (Opcional):</label>
+                    <input type="text" id="nombre" name="nombre" placeholder="Ej. Juan Pérez">
+
+                    <label for="categoria">Categoría:</label>
+                    <select id="categoria" name="categoria" required>
+                        <option value="">Selecciona una opción</option>
+                        <option value="seguridad">Seguridad</option>
+                        <option value="infraestructura">Infraestructura / Calles</option>
+                        <option value="parques">Parques y Jardines</option>
+                        <option value="cultura">Cultura y Deporte</option>
+                        <option value="ecologia">Medio Ambiente</option>
+                    </select>
+
+                    <label for="descripcion">Descripción de la propuesta:</label>
+                    <textarea id="descripcion" name="descripcion" rows="5" required placeholder="Describe tu idea a detalle..."></textarea>
+
+                    <button type="submit" class="btn-primary">Enviar Propuesta</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2024 Ciudadanos de La Piedad, Michoacán.</p>
+    </footer>
+</body>
+</html>
